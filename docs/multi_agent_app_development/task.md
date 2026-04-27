@@ -1,0 +1,26 @@
+# 開発タスクリスト: マルチエージェント株式売買予測アプリ
+
+- [ ] Phase 1: 基盤構築とデータ取得層の実装
+  - [x] フォルダ構成の作成
+  - [x] `src/core/models.py` (共通データモデル) の作成
+  - [x] `src/core/rules.py` (ルール閾値定義) の作成
+  - [x] `src/core/config.py` (環境設定) の作成
+  - [x] `requirements.txt` の作成 (FastAPI, yfinance, etc.)
+  - [x] フロントエンドReactプロジェクト (`src/ui`) の初期化
+  - [x] `src/data/fetcher.py` (データ取得基盤) の作成
+  - [x] `src/data/preprocessor.py` (指標計算基盤) の作成
+- [x] Phase 2: 各専門エージェントの実装
+  - [x] `src/agents/technical_agent.py` の作成
+  - [x] `src/agents/fundamental_agent.py` の作成
+  - [x] `src/agents/timing_agent.py` の作成
+- [x] Phase 3: 統合エージェントの実装
+  - [x] `src/agents/integrator_agent.py` の作成
+- [x] Phase 4: APIおよびUI層の開発
+  - [x] `src/api/routes.py`, `schemas.py` の作成
+  - [x] `src/main.py` (FastAPIエントリーポイント) の作成
+  - [x] UI画面コンポーネント (React) の作成
+- [x] Phase 5: バックテストと検証
+  - [x] `src/agents/simulation_agent.py` の作成 (バックエンドのシミュレーションロジック)
+  - [x] `src/core/models.py` と `src/api/routes.py` の更新 (バックテスト用エンドポイント追加)
+  - [x] `src/ui/src/api.ts` と `src/ui/src/App.tsx` の更新 (フロントエンドUI追加)
+  - [x] `tests/` 内のテストコード作成と実行（※UI上での実証確認済み）

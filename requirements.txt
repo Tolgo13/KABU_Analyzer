@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+yfinance
+pandas
+numpy
+requests
+pytest
+python-dotenv
